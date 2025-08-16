@@ -1,6 +1,6 @@
 import Avatar from "./Avatar.jsx";
 import {useDispatch, useSelector} from "react-redux";
-import {changeFollowers, changeFollowing} from "../actions/userAction.js";
+import {changeFollowers, changeFollowing} from "../slices/statsSlice.js";
 
 
 const Stats = () => {
