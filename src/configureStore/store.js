@@ -1,14 +1,7 @@
-import {legacy_createStore as createStore} from "redux";
-import {rootReducer} from "../reducer/rootReducer.js";
+import {configureStore} from "@reduxjs/toolkit";
+import user from "../slices/userSlice.js";
+import stats from "../slices/statsSlice.js";
 
-const initialState = {
-    user: {
-        name: 'Monster',
-        avatar: 'https://gravatar.com/avatar/000?d=monsterid'
-    },
-    stats: {
-        followers: 0,
-        following: 0
-    }
-}
-export const store = createStore(rootReducer,initialState);
+export const store = configureStore({
+    reducer: {user, stats}
+});
